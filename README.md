@@ -19,3 +19,5 @@ Commong config files
 14. Neovim
 15. `mkdir -p ~/.config/nvim`
 16. `cp ./nvim/init.lua ~/.config/nvim/`
+17. Rex (Aura Theme)
+18. `mkdir -p ~/.config/rex && cp -r ./rex/. ~/.config/rex/`
